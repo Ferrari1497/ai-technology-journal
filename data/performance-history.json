@@ -1004,5 +1004,15 @@
     "bounceRate": 44.193599677805636,
     "avgTimeOnPage": 220.59645592950002,
     "posts": []
+  },
+  {
+    "date": "2026-11-30",
+    "pageViews": 4841,
+    "revenue": 1306,
+    "seoScore": 75,
+    "engagementRate": 74.02762505509051,
+    "bounceRate": 66.78758827907086,
+    "avgTimeOnPage": 239.83818684530314,
+    "posts": []
   }
 ]
